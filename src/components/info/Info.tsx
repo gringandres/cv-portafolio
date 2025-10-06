@@ -36,7 +36,7 @@ const Info = () => {
             <article className="info__card">
               <PiBooksLight className="info__icon" />
               <h5>Studys</h5>
-              <small>React, JS, Node, Ts, MERN</small>
+              <small>React, JS, Node, Ts, MERN, NextJs</small>
             </article>
           </div>
 

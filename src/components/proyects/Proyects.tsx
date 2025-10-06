@@ -4,6 +4,7 @@ import IMG2 from "../../assets/Screenshot 2023-12-09 at 3.25.41 PM.png";
 import IMG3 from "../../assets/Screenshot 2023-12-09 at 3.26.03 PM.png";
 import IMG4 from "../../assets/Screenshot 2023-12-09 at 3.26.37 PM.png";
 import IMG5 from "../../assets/Screenshot 2023-12-09 at 3.24.55 PM.png";
+import IMG6 from "../../assets/Screenshot 2025-10-06 at 6.05.45 AM.png";
 
 import "./proyects.css";
 const Proyects = () => {
@@ -42,6 +43,13 @@ const Proyects = () => {
       title: "Calculator for University grades class",
       github: "https://github.com/gringandres/tallerNotasParalela1",
       demo: "https://classnotesabr.netlify.app",
+    },
+    {
+      id: 6,
+      image: IMG6,
+      title: "Simply Wordle",
+      github: "https://github.com/gringandres/wordle",
+      demo: "https://wordleandres.netlify.app/",
     },
     {
       loading: true,
